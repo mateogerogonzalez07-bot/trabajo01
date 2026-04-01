@@ -1,0 +1,122 @@
+.Encabezado {
+    background-color: #4a2abd;
+    padding: 10px;
+    text-align: center;
+    color: darkgrey;
+    font-family: Arial, sans-serif;
+}
+.Menu{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    width: 10%;
+    text-align: left;
+    color: blue;
+    background-color: black;
+}
+nav ul li a:focus{
+   border: 2px solid red;
+   background-color: yellow;
+}
+a
+{
+   color:blue;
+}
+body{
+    background-color:darkgreen;
+}
+.Volver{
+    background-color: chocolate;
+    color: white;
+    padding: 10px;;
+    display:block;
+    width:fit-content;                                  /*este, hace que el cuadro tome la misma forma que el contenido*/
+    cursor: pointer;                                /*El display: block, hace que el elemento se comporte como un bloque*/
+}
+.Educacion{
+    color: black;
+    padding: 10px;
+    display:block;
+    width:fit-content;                                  /*este, hace que el cuadro tome la misma forma que el contenido*/
+    font-family: Arial, sans-serif;
+}
+.Habilidades{
+    color: black;
+    padding: 10px;
+    display:block;
+    width:fit-content;                                  /*este, hace que el cuadro tome la misma forma que el contenido*/
+    font-family: Arial, sans-serif;
+}
+
+.Experiencia{
+    color:darkorange;
+    padding: 10px;
+    display:block;
+    width:fit-content;                                  /*este, hace que el cuadro tome la misma forma que el contenido*/
+    font-family: Arial, sans-serif;
+    
+}
+.Jardin{
+    color: white;
+}
+ul li.Jardin+li{
+    color: red;
+}
+ul li.Primaria+li{
+    color: orange;
+}
+ul li.Secundaria+li{
+    color: yellow;
+}
+.Habilidades-Img{
+    width: 100px;
+    height: 100px;
+}
+#final,a{
+    background-color: black;
+   color: rgb(233, 129, 10);
+    padding: 10px;;
+    display:block;
+    width:fit-content;                                  /*este, hace que el cuadro tome la misma forma que el contenido*/
+    cursor: pointer;                                /*El display: block, hace que el elemento se comporte como un bloque*/
+    text-decoration: none;
+}
+#inicio,a{
+    background-color: black;
+    color: rgb(233, 129, 10);
+    padding: 10px;;
+    display:block;
+    width:fit-content;                                  /*este, hace que el cuadro tome la misma forma que el contenido*/
+    cursor: pointer;                                /*El display: block, hace que el elemento se comporte como un bloque*/
+    text-decoration: none;
+
+}
+img:hover{
+    transform: scale(1.2);
+    filter:invert();
+}
+.listas-tech li{
+    color: white;
+    margin: 5px;                                 /*este, hace que el cuadro tome la misma forma que el contenido*/
+    font-family: Arial, sans-serif;
+}
+.listas-tech li::before{
+    content: "🌐";
+}
+.listas-tech li::after{
+    content: "🚀";
+}
+.listas-tech li:nth-child(odd){
+    color: gold; 
+    border: rgb(143, 15, 15) solid;                  /*este, hace que el cuadro tome la misma forma que el contenido*/
+}
+.listas-tech li:nth-child(even){
+    border: rgb(154, 194, 10) solid;
+}
+.listas-tech li:nth-child(2n){
+   color:deepskyblue;                 /*este, hace que el cuadro tome la misma forma que el contenido*/
+}
+input:focus, select:focus, textarea:focus{
+    border: solid rgb(21, 206, 67);
+}
